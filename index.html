@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Interview Question Day4</title>
+</head>
+<body>
+    <h3>Q1.What are objects in javascript?</h3>
+    <p>Ans:-1 Javascript Object is a non-premitive data types that store the multiple collection of data like a key and value pairs. </p>
+    <h3>Q2.What are function constructors?</h3>
+    <p>Ans:-2 Function constructors are JavaScript functions used with the new keyword to create and initialize objects with similar properties and methods, enabling object-oriented programming and code reusability.</p>
+    <h3>Q3.Give an example of inheritance using function constructor?</h3>
+    <p>Ans:-3 A function the Student constructor inherits properties using call() and methods using Object.create() from the Person constructor.</p>
+    <h3>Q4.What is the use of setTimeout?</h3>
+    <p>Ans:-4 setTimeout() is used to execute a function once after a specified delay without blocking the execution of the program.</p>
+   <h3>Q5.What are promises and why do we need them?</h3> 
+   <p>Ans:-5 A Promise in JavaScript is an object that represents the eventual completion or failure of an asynchronous operation and its resulting value.<pre>
+    A promise has three states:
+    1.Pending – initial state.
+    2.Fulfilled – operation completed successfully.
+    3.Rejected – operation failed. </pre></p>
+    <h3>Q6.What is the purpose of async/await keywords?</h3>
+    <p>Ans:-6 Async/await is used to write asynchronous code that looks synchronous, making it easier to read and maintain. <pre>
+        1.async → makes a function return a promise
+        2.await → waits for the promise to resolve</pre></p>
+<h3>Q7.What is Callback Hell?</h3>
+<p>Ans:-7 Callback hell occurs when multiple nested callbacks make the code difficult to read and maintain.</p>
+<h3>Q8.What is a Promise?</h3>
+<p>Ans:-8 A Promise is an object that represents the result of an asynchronous operation. <pre>
+<h4>Promise States:</h4>1.Pending
+2.Fulfilled
+3.Rejected</pre></p>
+<h3>Q9.What are Arrow Functions?</h3>
+<p>Ans:-9 Arrow functions are a shorter syntax for writing functions in JavaScript. </p>
+<h3>Q10.Give an example of async/await?</h3>
+<p>Ans:-10 <pre>function getData() {
+  return new Promise(resolve => {
+    setTimeout(() => {
+      resolve("Data received");
+    }, 2000);
+  });
+}
+
+async function fetchData() {
+  const result = await getData();
+  console.log(result);
+}
+fetchData();</pre> </p> 
+<h3>Q11.Difference between null and undefined and where to use what?</h3>
+<p>Ans:-11 <pre> null:→ when you want to reset/empty a value
+        let b = null;
+        console.log(b);
+
+undefined:→ when value is not assigned yet.
+          let a;
+          console.log(a);</pre></p>
+<h3>Q12.Code to explain map() and filter() in arrays?</h3>
+<p>Ans12.  map() – transforms each element <pre>
+const numbers = [1, 2, 3, 4];
+const doubled = numbers.map(num => num * 2);
+console.log(doubled); // [2, 4, 6, 8]
+
+filter() – selects elements based on condition
+const numbers = [1, 2, 3, 4, 5];
+const evenNumbers = numbers.filter(num => num % 2 === 0);
+console.log(evenNumbers); </pre></p>
+<script src="./script.js"></script>
+    <script src="./script.js"></script>
+</body>
+</html>
